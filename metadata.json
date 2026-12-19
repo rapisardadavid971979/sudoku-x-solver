@@ -1,0 +1,6 @@
+{
+  "name": "Sudoku X Solver",
+  "description": "An interactive Diagonal Sudoku (Sudoku X) solver with real-time conflict checking, pencil marks, and step-by-step logical explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
